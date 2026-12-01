@@ -152,7 +152,7 @@
     "@ai-sdk/openai": "^4.0.91",
     "@arethetypeswrong/cli": "^0.18.5",
     "@astrojs/starlight": "0.42.8",
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
